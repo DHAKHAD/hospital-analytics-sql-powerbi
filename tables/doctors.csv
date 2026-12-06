@@ -1,0 +1,51 @@
+doctor_id,doctor_name,department_id,specialization,years_experience,consultation_fee
+D0001,Dr. Aarav Nagar,1,Cardiologist,19,1733.87
+D0002,Dr. Vikram Singh,5,General Physician,21,2225.0
+D0003,Dr. Rohan Khan,3,Orthopedic Surgeon,6,2753.68
+D0004,Dr. Ananya Kapoor,8,Gynecologist,19,2393.52
+D0005,Dr. Priya Verma,6,Oncologist,7,1755.73
+D0006,Dr. Neha Mehta,6,Oncologist,12,2660.85
+D0007,Dr. Rahul Joshi,8,Gynecologist,17,2463.25
+D0008,Dr. Karan Iyer,6,Oncologist,13,1331.75
+D0009,Dr. Meera Malhotra,1,Cardiologist,15,1021.25
+D0010,Dr. Arjun Patel,9,Gastroenterologist,20,2100.16
+D0011,Dr. Isha Gupta,2,Neurologist,19,1573.6
+D0012,Dr. Nikhil Reddy,1,Cardiologist,23,2596.93
+D0013,Dr. Pooja Rao,7,Dermatologist,19,1269.81
+D0014,Dr. Aditya Sharma,4,Pediatrician,13,983.23
+D0015,Dr. Sneha Nagar,6,Oncologist,7,2197.79
+D0016,Dr. Varun Singh,10,Emergency Physician,19,2738.27
+D0017,Dr. Kavya Khan,5,General Physician,11,1603.87
+D0018,Dr. Manish Kapoor,1,Cardiologist,13,1260.0
+D0019,Dr. Simran Verma,5,General Physician,7,1803.84
+D0020,Dr. Amit Mehta,4,Pediatrician,9,2172.65
+D0021,Dr. Aarav Joshi,10,Emergency Physician,13,2482.09
+D0022,Dr. Vikram Iyer,7,Dermatologist,18,1493.5
+D0023,Dr. Rohan Malhotra,8,Gynecologist,20,2429.05
+D0024,Dr. Ananya Patel,9,Gastroenterologist,12,1447.82
+D0025,Dr. Priya Gupta,3,Orthopedic Surgeon,17,1165.53
+D0026,Dr. Neha Reddy,9,Gastroenterologist,8,913.99
+D0027,Dr. Rahul Rao,8,Gynecologist,19,2163.22
+D0028,Dr. Karan Sharma,5,General Physician,18,2383.39
+D0029,Dr. Meera Nagar,6,Oncologist,13,1980.61
+D0030,Dr. Arjun Singh,1,Cardiologist,7,1117.61
+D0031,Dr. Isha Khan,5,General Physician,17,1795.08
+D0032,Dr. Nikhil Kapoor,9,Gastroenterologist,15,2353.5
+D0033,Dr. Pooja Verma,6,Oncologist,17,1951.8
+D0034,Dr. Aditya Mehta,1,Cardiologist,15,1477.51
+D0035,Dr. Sneha Joshi,7,Dermatologist,5,1729.76
+D0036,Dr. Varun Iyer,10,Emergency Physician,9,1676.2
+D0037,Dr. Kavya Malhotra,10,Emergency Physician,21,1344.49
+D0038,Dr. Manish Patel,9,Gastroenterologist,6,1434.63
+D0039,Dr. Simran Gupta,10,Emergency Physician,10,2157.64
+D0040,Dr. Amit Reddy,2,Neurologist,15,2389.41
+D0041,Dr. Aarav Rao,10,Emergency Physician,17,1672.14
+D0042,Dr. Vikram Sharma,5,General Physician,20,1217.25
+D0043,Dr. Rohan Nagar,4,Pediatrician,5,1071.09
+D0044,Dr. Ananya Singh,8,Gynecologist,18,1777.57
+D0045,Dr. Priya Khan,8,Gynecologist,8,1851.99
+D0046,Dr. Neha Kapoor,10,Emergency Physician,7,2223.01
+D0047,Dr. Rahul Verma,5,General Physician,13,1623.94
+D0048,Dr. Karan Mehta,3,Orthopedic Surgeon,10,2097.54
+D0049,Dr. Meera Joshi,7,Dermatologist,11,1066.53
+D0050,Dr. Arjun Iyer,4,Pediatrician,7,2727.61
